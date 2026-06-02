@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "335042307658",
+    "firebase_url": "https://ai-resume-builder-2112003-default-rtdb.firebaseio.com",
+    "project_id": "ai-resume-builder-2112003",
+    "storage_bucket": "ai-resume-builder-2112003.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:335042307658:android:8436ec2503eced718ee8b3",
+        "android_client_info": {
+          "package_name": "com.example.ai_resume_builder"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "335042307658-o6pgsm9be54lgbfaq7nt75de7uhgin9j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ai_resume_builder",
+            "certificate_hash": "e1bdd6b69c382926c16da7d6f50420cce90f87b6"
+          }
+        },
+        {
+          "client_id": "335042307658-cgajscb03h5d1uhfe3fsiu5oj7tarhdh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwBAVFDaP6X1GdYjEDBE8lnBvpGPKEPSU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "335042307658-cgajscb03h5d1uhfe3fsiu5oj7tarhdh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "335042307658-qrd8vu0bkho87b4daa2p1mk39cg6lpdl.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.aiResumeBuilder"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
